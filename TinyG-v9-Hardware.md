@@ -1,7 +1,7 @@
 This page contains general information about TinyG v9 hardware. The v9 is still under development and may change.
 
 _PRELIMINARY - This is still being iterated_
-
+![](https://lh3.googleusercontent.com/pw/ACtC-3dJHPIdicz-3TI4yQj3ONDHbs3Vrf7UtX3XbzstA82mrldIVyiRJx-Vy3q-NQXEyXG_z_WkzFyH6EBxn5V2rTZK3HCgn-GNf4QWbffKelva-KxggTNigKDZLBTluwG8oAn2DjULR4yijfJkTk4gQmFcfg=w1397-h1862-no?authuser=0)  
 TinyG v9 is intended for use by individuals building a system, as well as by system manufacturers looking to reduce costs in assembly and maintenance while maintaining high reliability. TinyG v9 has a number of features designed to support these 2 (sometime competing) goals. In general, there are choices for how to assemble and use the IO connectors.
 
 ### Board Dimensions
