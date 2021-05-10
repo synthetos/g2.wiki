@@ -13,7 +13,7 @@ Windows users need download an INF file in order to use g2core. Use this [G2 Win
 Here is a video tutorial explaining how to install the g2core drivers on windows 7.<br>
 www.youtube.com/watch?v=UCF4FoVghsI
 
-Windows 10 does not need this procedure and should work out-of-the-box.
+Windows 10 does not need this procedure and should work out-of-the-box. After flashing an Due, make sure to switch from the "Programming" port to the "Native" USB port before attempting to connect to G2core.
 
 
 ## Connecting
