@@ -13,7 +13,7 @@ To initiate a probe cycle send `G38.x AXES Fnnn`. Any axis or axes may be used (
 
 In a probing cycle the toolhead moves towards the target in a straight line at the defined feed rate. _In inverse time feed mode, the feed rate is such that the whole motion from the current position to the target would take the specified time._ The move stops (within machine acceleration limits) when the target is reached or when the requested change in the probe input takes place, whichever occurs first. The probe may then perform a small backoff move to position the tool at the exact motor step on which the probe input tripped. This will be seen as a second move. 
 
-After probing is complete results are available in a JSON probe report. The probe report contains probe status `e` set to 1 for success, or 0 if not tripped, and the end positions of the axes. Positions are in machine coordinates (absolute coordinates) and in millimeters. A probe report can be invoked by requesting requesting `{prb:n}`. Values may also be queried individually as `{prbe:n}`, `{prbz:n}` or similar.
+After probing is complete results are available in a JSON probe report. The probe report contains probe status `e` set to 1 for success, or 0 if not tripped, and the end positions of the axes. Positions are in machine coordinates (absolute coordinates) and in millimeters. A probe report can be invoked by requesting `{prb:n}`. Values may also be queried individually as `{prbe:n}`, `{prbz:n}` or similar.
 
 A probe report can also be automatically returned if `{prbr:t}` has been set (default value). Set `{prbr:f}` to disable automatic reports.
  
