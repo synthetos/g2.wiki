@@ -1,14 +1,18 @@
 _This page is for uploading an already compiled G2 binary to a target board using Atmel Studio 7 (or greater) and the Atmel ICE programmer/debugger. This requires Windows or a VM for AS6. Please see [Getting Started with G2](Getting-Started-with-G2) for information about other options._
 
-**Note: This page needs updating**
+##**Note: As of Feb 2023 atmel studio flashing is longer supported please see link below:**
+While this process still might work.  Your mileage may vary.  Our official support for this method has been dropped.  
 
-### Step 1 - Get the TinyG2.bin file
+[Flashing g2core with WSL](Flashing-G2core-with-wsl)
+<hr>
+##DEPRECATED
+### Step 1 - Get the g2core.bin file
 
 **Option 1** - Compile your own using the instruction in [[Compiling G2 on Windows (Atmel Studio 7)]]
 
 **Option 2** - Get the tinyg2.bin binary firmware files from http://synthetos.github.io/g2/
 
-### Step 2 - Program TinyG2 onto the Due Using Atmel-ICE
+### Step 2 - Program g2core onto the Due Using Atmel-ICE
 Select the Tools / Device Programming menu.
 _I've omitted a lot of steps, but there are some things to watch for_
 * Make sure the ribbon cable is plugged into the SAM port, not the AVR port
