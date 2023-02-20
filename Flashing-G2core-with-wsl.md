@@ -9,7 +9,7 @@ If yo have not already done so you need to install WSL2 for Windows.
 WSL 2 dropped USB support.  So you need to install usbipid-win to attach g2 to WSL.  This is not complicated. 
 
 
-#####There is an execellent post on how to do this here:
+####There is an execellent post on how to do this here:
     https://devblogs.microsoft.com/commandline/connecting-usb-devices-to-wsl/#attaching-a-device
 
 ### Attaching to WSL
