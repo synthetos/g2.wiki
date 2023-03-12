@@ -1,7 +1,7 @@
 
-If yo have not already done so you need to install WSL2 for Windows.
+If you have not already done so you need to install WSL2 for Windows.
 
-###To install WSL2 on Windows 10
+### To install WSL2 on Windows 10
     1.  Open Command Prompt as admin and run “wsl –install.”
     2.  Update the WSL2 kernel, run the “wsl –update” command.
 
